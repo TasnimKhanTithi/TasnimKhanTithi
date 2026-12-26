@@ -4,6 +4,9 @@ I'm a final-year Computer Science and Engineering student at Daffodil Internatio
 
 ## Projects
 
+- [Malicious URL Classification](https://github.com/TasnimKhanTithi/malicious-url-classification): sorts URLs into four classes. The best model, XGBoost, reached 0.944 macro-F1. Group project.
+- [Bus Ticket Database](https://github.com/TasnimKhanTithi/bus-ticket-database): a MySQL database with 13 tables, views, a trigger and a stored procedure. Group project.
+- [Fitness Tracker](https://github.com/TasnimKhanTithi/fitness-tracker-java): a Java console app for goals and daily habits. Group project.
 - [City Scene](https://github.com/TasnimKhanTithi/city-scene-opengl): an animated 2D city in C++ and OpenGL.
 - [OSPF Network Lab](https://github.com/TasnimKhanTithi/cisco-ospf-network-lab): a small routed network with 3 routers and 6 subnets, made in Cisco Packet Tracer.
 
