@@ -1,6 +1,6 @@
 # Hi, I'm Tasnim Khan Tithi
 
-I'm a final-year Computer Science and Engineering student at Daffodil International University in Bangladesh. I like machine learning, and my thesis is about finding tumors in ultrasound images with only a small amount of labeled data.
+I'm a Computer Science and Engineering graduate from Daffodil International University in Bangladesh (December 2026). I like machine learning, and my thesis was about finding tumors in ultrasound images with only a small amount of labeled data.
 
 ## Thesis
 
@@ -14,7 +14,7 @@ I worked on this with Mariam Az Samia, supervised by Dr. Md Zahid Hasan. We trai
 
 - [Malicious URL Classification](https://github.com/TasnimKhanTithi/malicious-url-classification): sorts URLs into four classes. The best model, XGBoost, reached 0.944 macro-F1. Group project.
 - [Bus Ticket Database](https://github.com/TasnimKhanTithi/bus-ticket-database): a MySQL database with 13 tables, views, a trigger and a stored procedure. Group project.
-- [Fitness Tracker](https://github.com/TasnimKhanTithi/fitness-tracker-java): a Java console app for goals and daily habits. Group project.
+- [Fitness Tracker](https://github.com/TasnimKhanTithi/fitness-tracker-java): a Java app for goals and daily habits, with console and window versions. Group project.
 - [City Scene](https://github.com/TasnimKhanTithi/city-scene-opengl): an animated 2D city in C++ and OpenGL.
 - [OSPF Network Lab](https://github.com/TasnimKhanTithi/cisco-ospf-network-lab): a small routed network with 3 routers and 6 subnets, made in Cisco Packet Tracer.
 
