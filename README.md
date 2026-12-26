@@ -2,6 +2,8 @@
 
 I'm a Computer Science and Engineering graduate from Daffodil International University in Bangladesh (December 2026). I like machine learning, and my thesis was about finding tumors in ultrasound images with only a small amount of labeled data.
 
+**Resume and CV:** [Resume (PDF)](https://tasnimkhantithi.github.io/files/Tasnim_Khan_Tithi_Resume.pdf) | [ATS CV (PDF)](https://tasnimkhantithi.github.io/files/Tasnim_Khan_Tithi_CV_ATS.pdf) | [Europass-style CV (PDF)](https://tasnimkhantithi.github.io/files/Tasnim_Khan_Tithi_CV_Europass.pdf) | [Tech and IT CV (PDF)](https://tasnimkhantithi.github.io/files/Tasnim_Khan_Tithi_CV_Tech_IT.pdf) | [Video resume](https://tasnimkhantithi.github.io/#video)
+
 ## Thesis
 
 **Frequency-Aware Semi-Supervised Tumor Segmentation Across Multi-Organ Ultrasound with Probabilistic Prototypes**
