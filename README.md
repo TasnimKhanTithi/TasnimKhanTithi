@@ -2,6 +2,12 @@
 
 I'm a final-year Computer Science and Engineering student at Daffodil International University in Bangladesh. I like machine learning, and my thesis is about finding tumors in ultrasound images with only a small amount of labeled data.
 
+## Thesis
+
+**Frequency-Aware Semi-Supervised Tumor Segmentation Across Multi-Organ Ultrasound with Probabilistic Prototypes**
+
+I worked on this with Mariam Az Samia, supervised by Dr. Md Zahid Hasan. We trained PyTorch models on 5,889 breast, ovarian and thyroid ultrasound images, with labels for only 20% of the training images.
+
 ## Projects
 
 - [Malicious URL Classification](https://github.com/TasnimKhanTithi/malicious-url-classification): sorts URLs into four classes. The best model, XGBoost, reached 0.944 macro-F1. Group project.
