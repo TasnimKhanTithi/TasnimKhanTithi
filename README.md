@@ -36,4 +36,6 @@ I have solved 220+ problems on [Codeforces](https://codeforces.com/profile/Tasni
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/tasnim-khan-tithi-456a83310/)
+I'm looking for an entry-level job in machine learning, data, software or IT, and I can start right away.
+
+[Email](mailto:tasnimtithi41@gmail.com) | [LinkedIn](https://www.linkedin.com/in/tasnim-khan-tithi-456a83310/) | [Portfolio](https://tasnimkhantithi.github.io/) | [Resume and CVs](https://tasnimkhantithi.github.io/resume.html)
