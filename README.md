@@ -1,0 +1,24 @@
+# Hi, I'm Tasnim Khan Tithi
+
+I'm a final-year Computer Science and Engineering student at Daffodil International University in Bangladesh. I like machine learning, and my thesis is about finding tumors in ultrasound images with only a small amount of labeled data.
+
+## Projects
+
+- [City Scene](https://github.com/TasnimKhanTithi/city-scene-opengl): an animated 2D city in C++ and OpenGL.
+- [OSPF Network Lab](https://github.com/TasnimKhanTithi/cisco-ospf-network-lab): a small routed network with 3 routers and 6 subnets, made in Cisco Packet Tracer.
+
+## Skills
+
+**Languages:** Python, Java, C, C++, SQL
+
+**Machine learning:** PyTorch, scikit-learn, XGBoost, pandas
+
+**Tools:** Jupyter, MySQL, Cisco Packet Tracer
+
+## Problem solving
+
+I have solved 220+ problems on [Codeforces](https://codeforces.com/profile/Tasnim_Khan_Tithi) and [Beecrowd](https://judge.beecrowd.com/en/profile/793043). I was also a finalist in the Unlock the Algorithm contest at DIU in 2024.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/tasnim-khan-tithi-456a83310/)
